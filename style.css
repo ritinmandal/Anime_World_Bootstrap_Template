@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+body{
+    background-color: black;
+}
+.container{
+    max-width: 1200px;
+}
+
+.rm{
+    height: 650px;
+}
+
+footer a:hover {
+    color:red !important;
+    transition: color 0.3s ease;
+  }
+
+  .km:hover{
+    color: red !important;
+  }
+
+
+  @media (max-width: 862px) { 
+    .card{
+        margin-top: 30px;
+    }
+   }
